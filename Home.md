@@ -1,3 +1,1 @@
-Welcome to the ds-km wiki!
-
-https://github.com/DataStewardshipPortal/ds-km/wiki
+Source wiki: https://github.com/DataStewardshipPortal/ds-km/wiki
